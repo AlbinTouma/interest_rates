@@ -1,0 +1,58 @@
+,ProviderId,ShopId,ProviderName,SubscriptionName,RateRange,RateBindTimeName,NumberOfFreeWithdrawals,DepositGuaranteeInfo
+0,134,1118,Lea Bank AB,Sparkonto Plus,"2,60 %",Rörlig,0.0,
+1,53,551,Nordax Bank,Sparkonto Smart,"2,55 %",Rörlig,0.0,
+2,137,593,Mangold,Depåkonto,"2,50 %",Rörlig,,Vi erbjuder statlig insättningsgaranti.<br/><br/>Mangolds depåkonto är en värdepappersdepå från vilken du kan köpa och sälja värdepapper.  Den fungerar även som ett sparkonto där du får ränta på ditt insatta kapital som du inte köper värdepapper för.
+3,117,1149,Froda,Sparkonto,"2,50 %",Rörlig,,
+4,110,1132,Serafim Finans,SeraFlex privat,"2,50 %",Rörlig,,
+5,23,381,Collector sparkonto,Sparkonto Max,"2,50 %",Rörlig,0.0,
+6,88,1008,Bank Norwegian,Sparkonto 31,"2,50 %",Rörlig,11.0,"Insättningar i Bank Norwegian, en del av NOBA Bank Group AB (publ), omfattas av den svenska statliga insättningsgarantin. Insättningsgarantin täcker för närvarande upp till 1 150 000 SEK per kund och institut. Skulle du ha mer än ett konto hos NOBA Bank Group AB (publ), läggs beloppen samman och garanteras upp till ett maximalt skyddsbelopp om 1 150 000 SEK."
+7,132,1190,Multitude Bank,Sparkonto Rörligt,"2,50 %",Rörlig,,Malta Depositor Compensation Scheme garanterar ditt insatta kapital och upplupna räntor hos Multitude Bank upp till €100 000.
+8,128,1188,Plus 1,Sparkonto Rörligt Mera,"2,50 %",Rörlig,12.0,
+9,157,1239,Fedelta,Rörligt,"2,45 %",Rörlig,,
+10,126,1145,Moank,Flex Plus,"2,45 %",Rörlig,,
+11,124,1176,Borgo,Sparkonto Rörligt,"2,45 %",Rörlig,,
+12,149,1221,Qred,Sparkonto Flex,"2,40 %",Rörlig,,
+13,111,1137,Morrow Bank,Sparkonto,"2,40 %",Rörlig,,Som en norsk affärsbank är Morrow Bank medlem i norska Bankenes sikringsfond (Bankgarantifonden). Svenska insättningar upp till motsvarande 100 000 EUR per kundrelation täcks av insättningsgarantin från Bankgarantifonden.<br/><br/>Här redovisar Morrow Bank sin effektiva ränta.
+14,23,381,Collector sparkonto,Sparkonto Extra,"2,40 %",Rörlig,,
+15,23,381,Collector sparkonto,Sparkonto Rörligt,"2,40 %",Rörlig,,
+16,126,1145,Moank,Flex,"2,40 %",Rörlig,,
+17,128,1188,Plus 1,Sparkonto Rörligt,"2,40 %",Rörlig,,
+18,51,611,Bluestep Bank,SuperFlex,"0,45 - 2,40 %",Rörlig,12.0,
+19,134,1118,Lea Bank AB,Sparkonto Rörligt,"2,40 %",Rörlig,,
+20,104,1078,EP Bank,Spar Rörlig,"2,30 %",Rörlig,,
+21,143,1218,Coeli,Sparkonto rörligt,"2,30 %",Rörlig,,
+22,80,982,Bankaktiebolaget Nordiska,Flex Plus,"2,30 %",Rörlig,,Insättningsgarantin täcker upp till 1 150 000 kronor per kund och institut. Nordiska erbjuder sparkonto under eget namn samt genom Rocker. Skulle du ha två eller fler konton både hos Nordiska och genom Rocker läggs beloppen samman och omfattas av den maximala gränsen på 1 150 000 kronor.
+23,45,557,TF Bank,TF Sparkonto Extra,"2,25 %",Rörlig,,
+24,37,493,PRA Spar,Sparkonto Rörligt,"2,25 %",Rörlig,,
+25,8,179,Resurs Bank,Sparkonto Max,"2,15 %",Rörlig,,
+26,106,1090,Qliro,Sparkonto Rörligt,"2,15 %",Rörlig,,
+27,4,159,Handelsbanken,Framtidskonto,"2,15 %",Rörlig,0.0,
+28,88,1008,Bank Norwegian,Sparkonto Plus,"2,10 %",Rörlig,6.0,"Insättningar i Bank Norwegian, en del av NOBA Bank Group AB (publ), omfattas av den svenska statliga insättningsgarantin. Insättningsgarantin täcker för närvarande upp till 1 150 000 SEK per kund och institut. Skulle du ha mer än ett konto hos NOBA Bank Group AB (publ), läggs beloppen samman och garanteras upp till ett maximalt skyddsbelopp om 1 150 000 SEK."
+29,29,491,Avida Finans,AvidaSpar,"2,00 %",Rörlig,,
+30,94,1046,Aros Kapital,Likvidkonto,"2,00 %",Rörlig,,
+31,109,1129,Northmill Bank,Sparkonto Rörligt,"2,00 %",Rörlig,,
+32,53,551,Nordax Bank,Sparkonto Xtra,"0,35 - 1,80 %",Rörlig,,
+33,19,189,Svea Bank,Sparkonto Rörligt,"1,80 %",Rörlig,,
+34,21,379,Marginalen,Sparkonto Rörligt,"1,75 %",Rörlig,,
+35,88,1008,Bank Norwegian,Sparkonto,"1,75 %",Rörlig,,"Insättningar i Bank Norwegian, en del av NOBA Bank Group AB (publ), omfattas av den svenska statliga insättningsgarantin. Insättningsgarantin täcker för närvarande upp till 1 150 000 SEK per kund och institut. Skulle du ha mer än ett konto hos NOBA Bank Group AB (publ), läggs beloppen samman och garanteras upp till ett maximalt skyddsbelopp om  1 150 000 SEK."
+36,121,1161,Lunar,Sparkonto Rörligt,"1,75 %",Rörlig,,Dina pengar omfattas av den statliga insättningsgarantin (Indskydergarantifonden på danska) upp till 100.000 EUR (ca 1.000.000 SEK).
+37,43,555,Lantmännen Finans,e-Kapitalkonto,"1,70 %",Rörlig,,
+38,74,966,Landshypotek Bank,Sparkonto Trygghet,"1,50 %",Rörlig,,
+39,145,1219,JAK Medlemsbank,Räntesparkonto,"1,50 %",Rörlig,,
+40,5,165,Ikano Bank,Sparkonto Plus,"1,15 - 1,45 %",Rörlig,4.0,
+41,115,1147,Klarna,Flex,"1,45 %",Rörlig,,
+42,139,1213,Ekobanken,Ekobanken Spar,"1,35 %",Rörlig,4.0,
+43,62,337,Nordnet,Sparkonto Rörligt,"1,35 %",Rörlig,,
+44,9,171,Danske Bank,Sparkonto,"0,05 - 1,30 %",Rörlig,,"Sparkonto omfattas av den danska insättningsgarantin (Garantiformuen) med ett kompletterande skydd från den svenska statliga insättningsgarantin. Insättningsgarantin innebär att du har rätt till ersättning upp till 100 000 euro. Om motvärdet av 100 000 euro understiger 1 150 000 kronor, som är det svenska garantibeloppet, kommer den svenska beloppsgränsningen att gälla. Utöver detta belopp kan du under vissa förutsättningar få ersättning för insättningar kopplade till särskilt angivna händelser.<br/>Garantiformuen kommer att utbetala garantin genom att, senast inom sju arbetsdagar från den dag banken försattes i konkurs eller danska myndigheter beslutat att garantin ska träda in, skicka ett betalningsuppdrag till Riksgälden som därefter utför utbetalningen.<br/>För mer information, besök danskebank.se och fs.dk."
+45,41,339,Avanza Bank,Sparkonto Rörligt,"1,30 %",Rörlig,,
+46,27,163,SBAB Bank,Sparkonto,"1,25 %",Rörlig,,
+47,5,165,Ikano Bank,Sparkonto,"1,15 %",Rörlig,,
+48,2,173,ICA Banken,Sparkonto Rörligt,"0,40 %",Rörlig,,
+49,45,557,TF Bank,TF Sparkonto Plus,"0,25 %",Rörlig,2.0,
+50,9,171,Danske Bank,Sparkonto XL,"0,15 %",Rörlig,,"Sparkonto omfattas av den danska insättningsgarantin (Garantiformuen) med ett kompletterande skydd från den svenska statliga insättningsgarantin. Insättningsgarantin innebär att du har rätt till ersättning upp till 100 000 euro. Om motvärdet av 100 000 euro understiger 1 150 000 kronor, som är det svenska garantibeloppet, kommer den svenska beloppsgränsningen att gälla. Utöver detta belopp kan du under vissa förutsättningar få ersättning för insättningar kopplade till särskilt angivna händelser.<br/>Garantiformuen kommer att utbetala garantin genom att, senast inom sju arbetsdagar från den dag banken försattes i konkurs eller danska myndigheter beslutat att garantin ska träda in, skicka ett betalningsuppdrag till Riksgälden som därefter utför utbetalningen.<br/>För mer information, besök danskebank.se och fs.dk."
+51,7,157,Nordea,Förmånskonto,"0,00 - 0,10 %",Rörlig,,
+52,3,161,SEB,Enkla Sparkontot,"0,00 - 0,10 %",Rörlig,,
+53,1,155,Swedbank,Sparkapitalkonto,"0,00 - 0,10 %",Rörlig,,
+54,67,941,Brocc Finance,Sparkonto Rörligt,"0,05 %",Rörlig,,
+55,4,159,Handelsbanken,Sparkonto Rörligt,"0,05 %",Rörlig,,
+56,1,155,Swedbank,e-sparkonto,"0,00 %",Rörlig,,
